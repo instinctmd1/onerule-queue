@@ -1,22 +1,26 @@
 {
- "updated": "2026-12-01T21:32:20Z",
+ "updated": "2026-12-01T22:25:32Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
   "name": "ONE RULE",
-  "followers": 0,
-  "posts_count": 0,
+  "followers": 1,
+  "posts_count": 1,
   "views_available": false,
-  "posts": []
+  "posts": [
+   {
+    "id": "18112166879359119",
+    "title": "In this town, every step you take makes you a little faster, for ever. An animated block c",
+    "link": "https://www.instagram.com/reel/Dga9u2JiLYF/",
+    "at": "2026-12-01T21:39:27Z",
+    "likes": 5,
+    "comments": 0,
+    "views": null
+   }
+  ]
  },
  "youtube": null,
  "queue": [
-  {
-   "id": "every-step-faster-4-p1",
-   "title": "In this town, every step you take makes you a little faster, for ever. An animated block c",
-   "due": "2026-12-01T21:37:32Z",
-   "youtube": false
-  },
   {
    "id": "homework-weighs-p1",
    "title": "Part 1/3 · HEAVY HOMEWORK",
@@ -45,6 +49,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 0
+  },
+  {
+   "t": "2026-12-01T22:25:32Z",
+   "followers": 1,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 5
   }
  ]
 }
