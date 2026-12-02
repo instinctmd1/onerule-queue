@@ -2,11 +2,12 @@
  "fails": {},
  "done": {
   "every-step-faster-4-p1": "18112166879359119",
-  "homework-weighs-p1": "18025099940738088"
+  "homework-weighs-p1": "18025099940738088",
+  "homework-weighs-p2": "18082174181407406"
  },
  "last": {
-  "id": "homework-weighs-p1",
-  "media_id": "18025099940738088",
-  "at": "2026-12-02T01:13:58Z"
+  "id": "homework-weighs-p2",
+  "media_id": "18082174181407406",
+  "at": "2026-12-02T05:04:16Z"
  }
 }
