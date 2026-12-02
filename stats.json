@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-02T04:33:37Z",
+ "updated": "2026-12-02T05:35:37Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
   "name": "ONE RULE",
   "followers": 2,
-  "posts_count": 2,
+  "posts_count": 3,
   "views_available": false,
   "posts": [
+   {
+    "id": "18082174181407406",
+    "title": "Part 2/3 · HEAVY HOMEWORK",
+    "link": "https://www.instagram.com/reel/Dgbwsw_Na47/",
+    "at": "2026-12-02T05:04:52Z",
+    "likes": 1,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18025099940738088",
     "title": "Part 1/3 · HEAVY HOMEWORK",
     "link": "https://www.instagram.com/reel/DgbWWIKBgg4/",
     "at": "2026-12-02T01:14:32Z",
-    "likes": 34,
+    "likes": 37,
     "comments": 0,
     "views": null
    },
@@ -30,12 +39,6 @@
  },
  "youtube": null,
  "queue": [
-  {
-   "id": "homework-weighs-p2",
-   "title": "Part 2/3 · HEAVY HOMEWORK",
-   "due": "2026-12-02T05:02:50Z",
-   "youtube": false
-  },
   {
    "id": "homework-weighs-p3",
    "title": "Part 3/3 · HEAVY HOMEWORK",
@@ -101,6 +104,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 57
+  },
+  {
+   "t": "2026-12-02T05:35:37Z",
+   "followers": 2,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 61
   }
  ]
 }
