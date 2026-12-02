@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:26:49Z",
+ "updated": "2026-12-02T00:28:04Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -13,7 +13,7 @@
     "title": "In this town, every step you take makes you a little faster, for ever. An animated block c",
     "link": "https://www.instagram.com/reel/Dga9u2JiLYF/",
     "at": "2026-12-01T21:39:27Z",
-    "likes": 7,
+    "likes": 14,
     "comments": 0,
     "views": null
    }
@@ -63,6 +63,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 7
+  },
+  {
+   "t": "2026-12-02T00:28:04Z",
+   "followers": 1,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 14
   }
  ]
 }
