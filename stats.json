@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:42:11Z",
+ "updated": "2026-12-02T10:43:28Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -13,7 +13,7 @@
     "title": "Part 3/3 · HEAVY HOMEWORK",
     "link": "https://www.instagram.com/reel/DgcM51fI1xy/",
     "at": "2026-12-02T09:11:25Z",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views": null
    },
@@ -22,7 +22,7 @@
     "title": "Part 2/3 · HEAVY HOMEWORK",
     "link": "https://www.instagram.com/reel/Dgbwsw_Na47/",
     "at": "2026-12-02T05:04:52Z",
-    "likes": 11,
+    "likes": 15,
     "comments": 0,
     "views": null
    },
@@ -141,6 +141,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 71
+  },
+  {
+   "t": "2026-12-02T10:43:28Z",
+   "followers": 2,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 76
   }
  ]
 }
