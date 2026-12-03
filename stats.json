@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:12:59Z",
+ "updated": "2026-12-03T14:14:16Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -65,7 +65,14 @@
   ]
  },
  "youtube": null,
- "queue": [],
+ "queue": [
+  {
+   "id": "one-rule-sorry-meter-p1",
+   "title": "In this town, a number over your head counts the sorries you owe.",
+   "due": "2026-12-03T17:00:30Z",
+   "youtube": false
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -344,6 +351,13 @@
   },
   {
    "t": "2026-12-03T13:12:59Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 95
+  },
+  {
+   "t": "2026-12-03T14:14:16Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
