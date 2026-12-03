@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:08:09Z",
+ "updated": "2026-12-03T11:09:20Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -13,7 +13,7 @@
     "title": "In this town, every sorry makes your voice louder. An animated block character story.",
     "link": "https://www.instagram.com/reel/Dgey8J3gEhC/",
     "at": "2026-12-03T09:22:08Z",
-    "likes": 1,
+    "likes": 16,
     "comments": 0,
     "views": null
    },
@@ -325,6 +325,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 80
+  },
+  {
+   "t": "2026-12-03T11:09:20Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 95
   }
  ]
 }
