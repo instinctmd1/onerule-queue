@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-03T12:10:39Z",
+ "updated": "2026-12-03T13:12:59Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
   "name": "ONE RULE",
   "followers": 3,
-  "posts_count": 5,
+  "posts_count": 6,
   "views_available": false,
   "posts": [
+   {
+    "id": "18142323523727634",
+    "title": "In this town, a sneeze swaps you with whoever last said your name. An animated block chara",
+    "link": "https://www.instagram.com/reel/DgfNUBPvofH/",
+    "at": "2026-12-03T13:12:51Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18164558722504334",
     "title": "In this town, every sorry makes your voice louder. An animated block character story.",
@@ -56,14 +65,7 @@
   ]
  },
  "youtube": null,
- "queue": [
-  {
-   "id": "sneeze-swap-p1",
-   "title": "In this town, a sneeze swaps you with whoever last said your name. An animated block chara",
-   "due": "2026-12-03T13:02:16Z",
-   "youtube": false
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -335,6 +337,13 @@
   },
   {
    "t": "2026-12-03T12:10:39Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 95
+  },
+  {
+   "t": "2026-12-03T13:12:59Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
