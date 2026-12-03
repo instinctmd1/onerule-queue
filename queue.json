@@ -1,0 +1,17 @@
+{
+ "ig_user_id": "17841480890841804",
+ "base_url": "https://instinctmd1.github.io/onerule-queue/",
+ "min_gap_min": 180,
+ "max_24h": 13,
+ "items": [
+  {
+   "id": "one-rule-sorry-meter-p1",
+   "story": "one-rule-sorry-meter",
+   "file": "v/acf7a6eb42a941aa.mp4",
+   "caption": "In this town, a number over your head counts the sorries you owe.\nWho owes you? Tell me why.\nA new town every day in this animated block character story. Follow for the next rule.\nFiction · made with AI.\n#onerule #inthistown #animatedstory #whatwouldyoudo",
+   "due": "2026-12-03T17:00:30Z",
+   "thumb_offset_ms": 34080,
+   "cover": "v/acf7a6eb42a941aa.jpg"
+  }
+ ]
+}
