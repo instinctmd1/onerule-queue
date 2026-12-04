@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:38:24Z",
+ "updated": "2026-12-04T13:39:24Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -13,7 +13,7 @@
     "title": "In this town, a number over your head counts the sorries you owe.",
     "link": "https://www.instagram.com/reel/Dgfn0CzqaJ_/",
     "at": "2026-12-03T17:04:19Z",
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "views": null
    },
@@ -518,6 +518,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 106
+  },
+  {
+   "t": "2026-12-04T13:39:24Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 107
   }
  ]
 }
