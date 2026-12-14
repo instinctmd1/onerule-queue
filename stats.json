@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-14T20:59:53Z",
+ "updated": "2026-12-14T22:05:47Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
   "name": "ONE RULE",
   "followers": 3,
-  "posts_count": 7,
+  "posts_count": 8,
   "views_available": false,
   "posts": [
+   {
+    "id": "17913033375597815",
+    "title": "In this school, your dragon's power is your rank. Mine was ZERO.",
+    "link": "https://www.instagram.com/reel/Dg8fCE4Q1ns/",
+    "at": "2026-12-14T22:05:37Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18139768846661319",
     "title": "In this town, a number over your head counts the sorries you owe.",
@@ -76,15 +85,15 @@
  "youtube": null,
  "queue": [
   {
-   "id": "emberfall-ep1-p1",
-   "title": "In this school, your dragon's power is your rank. Mine was ZERO.",
-   "due": "2026-12-14T21:30:00Z",
-   "youtube": false
-  },
-  {
    "id": "emberfall-ep2-p1",
    "title": "In this school, your dragon's power is your rank. Mine is ONE. Its mother is ONE MILLION.",
    "due": "2026-12-15T14:06:41Z",
+   "youtube": false
+  },
+  {
+   "id": "emberfall-ep3-p1",
+   "title": "In this school, your dragon's power is your rank. The most dangerous dragon alive has a po",
+   "due": "2026-12-16T02:09:46Z",
    "youtube": false
   }
  ],
@@ -1157,6 +1166,13 @@
   },
   {
    "t": "2026-12-14T20:59:53Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 109
+  },
+  {
+   "t": "2026-12-14T22:05:47Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
