@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:34:52Z",
+ "updated": "2026-12-14T20:59:53Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -74,8 +74,21 @@
   ]
  },
  "youtube": null,
- "queue": [],
- "paused": "Paused from the Mac at 2026-12-04T03:10:53 (STOP file).",
+ "queue": [
+  {
+   "id": "emberfall-ep1-p1",
+   "title": "In this school, your dragon's power is your rank. Mine was ZERO.",
+   "due": "2026-12-14T21:30:00Z",
+   "youtube": false
+  },
+  {
+   "id": "emberfall-ep2-p1",
+   "title": "In this school, your dragon's power is your rank. Mine is ONE. Its mother is ONE MILLION.",
+   "due": "2026-12-15T14:06:41Z",
+   "youtube": false
+  }
+ ],
+ "paused": null,
  "errors": [],
  "history": [
   {
@@ -1137,6 +1150,13 @@
   },
   {
    "t": "2026-12-14T14:34:52Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 109
+  },
+  {
+   "t": "2026-12-14T20:59:53Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
