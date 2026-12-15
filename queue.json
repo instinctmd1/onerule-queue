@@ -1,0 +1,44 @@
+{
+ "ig_user_id": "17841480890841804",
+ "base_url": "https://instinctmd1.github.io/onerule-queue/",
+ "min_gap_min": 600,
+ "max_24h": 13,
+ "items": [
+  {
+   "id": "emberfall-ep2-p1",
+   "story": "emberfall-ep2",
+   "file": "v/dedaeceacc9a45bc.mp4",
+   "caption": "In this school, your dragon's power is your rank. Mine is ONE. Its mother is ONE MILLION.\nEMBERFALL · Episode 2 · The mother\nWould you keep Ash, or send it away to save the school? Tell me why.\nEpisode 3 tomorrow. Follow so it finds you.\nFiction · an animated story made with AI.\n#onerule #emberfall #dragonacademy #animatedstory",
+   "due": "2026-12-15T14:06:41Z",
+   "thumb_offset_ms": 87820,
+   "cover": "v/dedaeceacc9a45bc.jpg"
+  },
+  {
+   "id": "emberfall-ep3-p1",
+   "story": "emberfall-ep3",
+   "file": "v/43f2329234494680.mp4",
+   "caption": "In this school, your dragon's power is your rank. The most dangerous dragon alive has a power of ZERO.\nEMBERFALL · Episode 3 · The one with no number\nWould you hand Ash over, run, or fight? Tell me why.\nFollow so episode 4 finds you.\nFiction · an animated story made with AI.\n#onerule #emberfall #dragonacademy #animatedstory",
+   "due": "2026-12-16T02:09:46Z",
+   "thumb_offset_ms": 85020,
+   "cover": "v/43f2329234494680.jpg"
+  },
+  {
+   "id": "emberfall-ep4-p1",
+   "story": "emberfall-ep4",
+   "file": "v/ab48a3ff3ca14146.mp4",
+   "caption": "In this school, your dragon's power is your rank. Someone just offered to erase every number in the world.\nEMBERFALL · Episode 4 · No more numbers\nWould you go with him, refuse, or trust the headmaster? Tell me why.\nFollow so episode 5 finds you.\nFiction · an animated story made with AI.\n#onerule #emberfall #dragonacademy #animatedstory",
+   "due": "2026-12-16T14:06:51Z",
+   "thumb_offset_ms": 83149,
+   "cover": "v/ab48a3ff3ca14146.jpg"
+  },
+  {
+   "id": "emberfall-ep5-p1",
+   "story": "emberfall-ep5",
+   "file": "v/a8387cb2a36c4a36.mp4",
+   "caption": "In this school, your dragon's power is your rank. I just put out the fire that hatches every egg.\nEMBERFALL · Episode 5 · The Ember\nWould you wake it, bury it, or tell the rider? Tell me why.\nFollow so episode 6 finds you.\nFiction · an animated story made with AI.\n#onerule #emberfall #dragonacademy #animatedstory",
+   "due": "2026-12-17T02:07:02Z",
+   "thumb_offset_ms": 81550,
+   "cover": "v/a8387cb2a36c4a36.jpg"
+  }
+ ]
+}
