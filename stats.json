@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:08:41Z",
+ "updated": "2026-12-15T01:10:17Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -100,6 +100,12 @@
    "id": "emberfall-ep4-p1",
    "title": "In this school, your dragon's power is your rank. Someone just offered to erase every numb",
    "due": "2026-12-16T14:06:51Z",
+   "youtube": false
+  },
+  {
+   "id": "emberfall-ep5-p1",
+   "title": "In this school, your dragon's power is your rank. I just put out the fire that hatches eve",
+   "due": "2026-12-17T02:07:02Z",
    "youtube": false
   }
  ],
@@ -1193,6 +1199,13 @@
   },
   {
    "t": "2026-12-15T00:08:41Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 109
+  },
+  {
+   "t": "2026-12-15T01:10:17Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
