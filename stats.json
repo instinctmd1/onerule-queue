@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:52:22Z",
+ "updated": "2026-12-16T01:53:55Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -13,7 +13,7 @@
     "title": "In this school, your dragon's power is your rank. Mine is ONE. Its mother is ONE MILLION.",
     "link": "https://www.instagram.com/reel/Dg-OORYhdyQ/",
     "at": "2026-12-15T14:17:20Z",
-    "likes": 5,
+    "likes": 6,
     "comments": 1,
     "views": null
    },
@@ -1374,6 +1374,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 114
+  },
+  {
+   "t": "2026-12-16T01:53:55Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 115
   }
  ]
 }
