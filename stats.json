@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:58:27Z",
+ "updated": "2026-12-16T05:00:06Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -13,7 +13,7 @@
     "title": "In this school, your dragon's power is your rank. The most dangerous dragon alive has a po",
     "link": "https://www.instagram.com/reel/Dg_hlnVS9lb/",
     "at": "2026-12-16T02:25:53Z",
-    "likes": 13,
+    "likes": 20,
     "comments": 0,
     "views": null
    },
@@ -22,7 +22,7 @@
     "title": "In this school, your dragon's power is your rank. Mine is ONE. Its mother is ONE MILLION.",
     "link": "https://www.instagram.com/reel/Dg-OORYhdyQ/",
     "at": "2026-12-15T14:17:20Z",
-    "likes": 7,
+    "likes": 8,
     "comments": 1,
     "views": null
    },
@@ -1398,6 +1398,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 129
+  },
+  {
+   "t": "2026-12-16T05:00:06Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 137
   }
  ]
 }
