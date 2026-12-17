@@ -1,20 +1,29 @@
 {
- "updated": "2026-12-17T01:43:02Z",
+ "updated": "2026-12-17T02:45:58Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
   "name": "ONE RULE",
   "followers": 3,
-  "posts_count": 11,
+  "posts_count": 12,
   "views_available": false,
   "posts": [
+   {
+    "id": "18023502470954646",
+    "title": "In this school, your dragon's power is your rank. I just put out the fire that hatches eve",
+    "link": "https://www.instagram.com/reel/DhCFJQIurFV/",
+    "at": "2026-12-17T02:14:51Z",
+    "likes": 1,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18165761986502871",
     "title": "In this school, your dragon's power is your rank. Someone just offered to erase every numb",
     "link": "https://www.instagram.com/reel/DhAzD7WT7-7/",
     "at": "2026-12-16T14:17:57Z",
     "likes": 2,
-    "comments": 0,
+    "comments": 1,
     "views": null
    },
    {
@@ -110,14 +119,7 @@
   ]
  },
  "youtube": null,
- "queue": [
-  {
-   "id": "emberfall-ep5-p1",
-   "title": "In this school, your dragon's power is your rank. I just put out the fire that hatches eve",
-   "due": "2026-12-17T02:07:02Z",
-   "youtube": false
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -1548,6 +1550,13 @@
    "subscribers": null,
    "yt_views": null,
    "ig_likes": 173
+  },
+  {
+   "t": "2026-12-17T02:45:58Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 174
   }
  ]
 }
