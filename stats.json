@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:06:01Z",
+ "updated": "2026-12-20T17:08:12Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -2134,6 +2134,13 @@
   },
   {
    "t": "2026-12-20T16:06:01Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 185
+  },
+  {
+   "t": "2026-12-20T17:08:12Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
