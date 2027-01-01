@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:17:00Z",
+ "updated": "2027-01-01T08:18:42Z",
  "channel": "onerule",
  "instagram": {
   "username": "onerule.town",
@@ -123,13 +123,6 @@
  "paused": null,
  "errors": [],
  "history": [
-  {
-   "t": "2026-12-04T08:35:26Z",
-   "followers": 3,
-   "subscribers": null,
-   "yt_views": null,
-   "ig_likes": 106
-  },
   {
    "t": "2026-12-04T09:36:31Z",
    "followers": 3,
@@ -3618,6 +3611,13 @@
   },
   {
    "t": "2027-01-01T07:17:00Z",
+   "followers": 3,
+   "subscribers": null,
+   "yt_views": null,
+   "ig_likes": 185
+  },
+  {
+   "t": "2027-01-01T08:18:42Z",
    "followers": 3,
    "subscribers": null,
    "yt_views": null,
